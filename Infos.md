@@ -1,7 +1,5 @@
 # Impfstatus Fortschritt Twitter Bot
 
-Stand: 04. Mai 2020
-
 ## Allgemeine Infos
 
 Der Account Impfstatus Fortschritt [@impf_progress](https://twitter.com/impf_progress) tweetet einmal täglich den Anteil der geimpften deutschen Bevölkerung und stellt diese mit einem Fortschrittsbalken dar. Inspiriert ist die Darstellung durch den Twitter Account [@year_progress](https://twitter.com/year_progress). 
